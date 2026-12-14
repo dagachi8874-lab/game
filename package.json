@@ -1,0 +1,15 @@
+{
+  "name": "classroom-grandprix-cloud",
+  "version": "2.0.0",
+  "description": "중학교 교실 5라운드 종합 스포츠 그랑프리 - 무설치 클라우드 릴레이 서버 (443 WSS 지원)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
